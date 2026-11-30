@@ -37,5 +37,3 @@ See `References.md` for the syntax references and background reading used while 
 Some of the code in this repository was written with AI assistance . The disclosure convention used across the project:
 - AI-suggested code that was taken **as-is** is flagged with an inline comment in that file.
 - AI-suggested code that was **not** taken as-is (adapted or rewritten before use) is not marked inline; that usage is documented separately via screenshots, kept outside this repository as part of the course's AI-disclosure requirement.
-## AI-Notice
-...
