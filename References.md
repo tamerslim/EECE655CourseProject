@@ -10,7 +10,7 @@
 **General References**
 - [DNSScapy](https://www.geeksforgeeks.org/python/how-to-make-a-dns-spoof-attack-using-scapy-in-python/)
 - [DNSManipulation](https://thepythoncode.com/code/make-dns-spoof-python)
-= [ScapyPacketMani](https://web.cecs.pdx.edu/~dmcgrath/courses/F26/netsec/nfqueue.html)
+- [ScapyPacketMani](https://web.cecs.pdx.edu/~dmcgrath/courses/F26/netsec/nfqueue.html)
 
 # Detector Reference List:
 
