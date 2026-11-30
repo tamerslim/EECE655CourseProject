@@ -1,0 +1,18 @@
+Re-ECH Detector Evaluation Summary
+Generated: 2026-11-29 05:57:03 UTC
+DNS mode: doh-optional  (warm-up: http://ech-warmup-nx-7f3a9c.com/)
+Repeats/phase: 20   Domains per pass: 10 (5 ECH + 5 non-ECH), shuffled
+
+Confusion matrix:
+  TP = 94   FN = 6   (positives = phase-2 ECH-enabled = 100)
+  FP = 45   TN = 55   (negatives = everything else      = 100)
+
+  TPR (recall / detection rate) = 0.940
+  FPR (false-positive rate)     = 0.450
+  Precision                     = 0.676
+  Accuracy                      = 0.745
+
+  TP decided by Method 1 = 94,  by Method 2 = 0
+
+Per-trial data (ROC-ready): /var/tmp/ech-runs/detector/detector_eval_doh-optional.csv
+  -> use columns roc_score (0..1) and ground_truth to plot the ROC curve.
